@@ -1,0 +1,157 @@
+# main:
+CLI
+structure
+
+setup.py
+PyPI + can be used as a module
+
+normal config files (users.json, config.json)
+save id/hash sums
+
+README.md
+Генерация документации(sphinx)
+
+# extra:
+cross-platform
+Запуск через Docker
+
+
+
+# features to add:
+
+ideas:
+    pinterest-dl: output manager
+    pinterest-dl: pathlib for paths and use default paths for linux (and for windows)
+    pinterest-dl: local git to back up deleted pins and their info, use git API for python
+    insert download link (just link to actual image) in image meta (do it with CLI option set of course)
+    Pintetest-dl: tui with images in terminal
+    Pinterest-dl: think about implementing something like pinterest API, but only those functions that can be useful. Use it to delete similar by content pins, create full backup (saving comments, title, ...), create account backup and restore it on new account (full, partialy), be able to create/edit profile patterns (like board structure that can be applied to new accounts)
+
+
+
+
+Pinterest-backup: 1) just save ids/links to all pins and save board and section structures
+2) save all info about every pin (comments, id/user/name/..., ...)
+3) same as 2) but with settings and GUI to choose individualy for group of pins
+
+
+do not download images if they were downloaded in another board (use json files with ids or hash checksum to check if some board has same pin and image is dpwnloaded)
+
+detect if there is same pins or content of the pin and be able to delete pins from the board
+
+
+normal command name
+
+
+options to add (
+    specify tor as a proxy (without need to type "-p socks5://....")
+    fuse videos from same pin option
+    specify below what size to download (dont download big files)
+    wait some time after some amount of requests
+    # change progress bar symbols
+    silent option
+    verbose option
+    print setting (maybe with colors?)
+)
+
+
+filetype recognition:
+    python-magic
+
+
+save data about what already downloaded (
+    use pin ID
+    store data in one file in user folder
+)
+
+
+custom errors (
+    need to be documented
+    for module-like usage
+)
+
+
+!! backup all pins urls !! (
+    function to copy and paste pins from backup to new account (something like backup for account)
+)
+
+
+progress bar (
+    same style for every pin type
+    file name in ""
+
+    New progress bar/s:
+        Downloding boards: <board>:<section>, <board>:all, ...
+        # insert here one more progress bar that shows total progress and with colors!
+        Currently downloading (<board in RED>:<section in GREEN> or <board>)
+        Downloading file to: <path to file>
+        |████████████████████| 100% # idea: red - 0-10%, yellow - 10-40%, orange - 40-70%, green - 70-100%
+)
+
+autocompletion for board and options
+
+
+# more unrealistic
+
+async progress show (
+    download different boards at the same time  
+    use stack data structure that store pins that need to be downloaded
+)
+
+preview of images with something like ueberzug
+
+daemon mode that monitors emails from Pinterest about pin deletion(
+    how to create a daemon from python programm without creating special daemon file for systemd?
+)
+
+Neuron network in pinterest-dl
+
+
+
+
+Sub-topics:
+
+
+# README.md:
+    add images
+    add sections
+    what can do section
+    add .gif(s)
+    fill exctions
+
+
+
+Timeline:
+
+    # first time (can be changed)
+    path for config / user data
+    path for content
+    path for driver
+
+    # just usage
+    # ...
+
+
+
+Fatal Problems:
+    too many requests -> connection error
+
+
+
+Clean-up:
+    every file header comment
+    every function comment
+    comments for everything (at least something)
+    remove commented out code
+    remove debug messages in comments and print's
+
+
+
+
+Ideas:
+
+add this:
+[...] Getting all images in this board: computer ... [ 173 / ? ] [➕] Found 195 image/videos
+Download into directory:  comp/antonellomiglio/Computer/
+[✔] Downloaded: |##################################################| 100.0% Complete   
+[i] Time Spent: 0:00:06

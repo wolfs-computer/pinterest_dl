@@ -1,0 +1,13 @@
+materials/
+tests/
+testenv/
+
+env/
+dist/
+pinterest_dl.egg-info/
+
+todo
+sites
+
+**/__pycache__/
+.python-version

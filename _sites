@@ -1,0 +1,35 @@
+
+pinterest.com:
+    https://ru.pinterest.com/draw_f_pinterest/ # account page
+    https://www.google.com/search?q=media-cache-ec0 # pinterest cached images
+
+
+example realisations:
+    https://github.com/RunOrVeith/pinterestDL
+    https://github.com/bstoilov/py3-pinterest
+    https://github.com/pinterest/pinterest-python-generated-api-client
+
+normal module example:
+    https://github.com/bstoilov/py3-pinterest/blob/a2f64a7a15262cf52166a37829eba4ef28744ce1/py3pin/Pinterest.py#L77
+    https://github.com/bstoilov/py3-pinterest/blob/a2f64a7a15262cf52166a37829eba4ef28744ce1/py3pin/Pinterest.py#L680
+
+
+webdriver-manager:
+    https://pypi.org/project/webdriver-manager/
+
+file extension:
+    https://stackoverflow.com/questions/16872139/how-can-i-get-a-file-extension-from-a-filetype
+    https://docs.python.org/3/library/mimetypes.html
+    https://stackoverflow.com/questions/10937350/how-to-check-type-of-files-without-extensions
+
+custom errors:
+    https://stackoverflow.com/questions/1319615/proper-way-to-declare-custom-exceptions-in-modern-python
+
+argparse:
+    https://stackoverflow.com/questions/74232984/argparse-how-to-change-the-default-help-usage-section
+
+
+# progress logger
+https://github.com/Edinburgh-Genome-Foundry/Proglog/blob/a30940710bdd52cebc65491984657ad26eca8365/proglog/proglog.py#L100
+
+

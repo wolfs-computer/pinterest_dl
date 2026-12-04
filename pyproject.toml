@@ -1,35 +1,23 @@
-[build-system]
-requires = ["setuptools"]
-build-backend = "setuptools.build_meta"
-
-[tool.setuptools.packages.find]
-exclude = ["materials", "venv/*", "testenv/*", "**/__pycache__/"]
-
-
 [project]
 name = "pinterest-dl"
-authors = [{name = "Kurochkin Dmitry", email = "goowolf.proc@gmail.com"}]
-description = "Programm for downloading media from Pinterest"
-
+version = "0.1.0"
+description = "Add your description here"
 readme = "README.md"
-license = {file = "LICENSE"}
-
-requires-python = ">=3.8"
-
-keywords = ["pinterest", "download"]
-classifiers = [
-    "Programming Language :: Python :: 3",
+authors = [
+    { name = "wolfs-computer", email = "goowolf.proc@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "colorama>=0.4.6",
+    "pillow>=13.0.0",
+    "requests>=2.34.2",
+    "selenium>=4.54.0",
+    "webdriver-manager>=4.1.2",
 ]
 
-dynamic = ["version", "dependencies"]
-
-[project.urls]
-Homepage = "https://github.com/wolfs-computer/pinterest_dl"
-
 [project.scripts]
-pinterest_dl = "pinterest_dl.__main__:main"
+pinterest-dl = "pinterest_dl:main"
 
-
-[tool.setuptools.dynamic]
-version = {attr = "pinterest_dl.__version__"}
-dependencies = {file = "requirements.txt"}
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
